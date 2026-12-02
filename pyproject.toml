@@ -1,7 +1,7 @@
 [project]
 name = "layout-studio-moss-image-regional-loras-adapter"
 description = "Regional prompting with character LoRAs for MOSS-Image thanks to this adapter node for The Layout Studio that separates Character Items for SAM3-segmented inpainting using character LoRAs."
-version = "1.2.0"
+version = "1.2.1"
 license = { file = "LICENSE" }
 requires-python = ">=3.9"
 dependencies = []
@@ -14,5 +14,5 @@ Issues = "https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras
 [tool.comfy]
 PublisherId = "rexoplanets"
 DisplayName = "The Layout Studio for MOSS-Image Regional LoRAs Adapter"
-Icon = "https://raw.githubusercontent.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/main/assets/images/layout-studio-for-moss-regional-loras-adapter-256x256.png"
-Banner = "https://raw.githubusercontent.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/main/assets/images/layout-studio-regional-loras-adapter-banner.png"
+Icon = "https://raw.githubusercontent.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/refs/heads/main/images/layout-studio-for-moss-rexo-logo-256x256.png"
+Banner = "https://raw.githubusercontent.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/refs/heads/main/images/layout-studio-regional-loras-adapter-banner.png"
