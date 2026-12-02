@@ -115,12 +115,12 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 4. Click **+ Add Bounding Box** in the header to add `Text`, `Object`, or `Character Item` bounding boxes to the canvas and their corresponding "cards" in the *Items* tab (tab 2).
 5. Enter the text (for Text Items) and the `caption` (prompt) in each Item Card.
 
-⚠️ **NOTE : For Character Items using character LoRAs:**
+    ⚠️ **NOTE : For Character Items using character LoRAs:**
 
-- Be sure to *include trigger words* (if any)
-- Make sure the Character Item # corresponds to its Character LoRA Group # and LoRA in the workflow. Re-order the Character Item cards via drag-and-drop if necessary.
+    - Be sure to *include trigger words* (if any)
+    - Make sure the Character Item # corresponds to its Character LoRA Group # and LoRA in the workflow. Re-order the Character Item cards via drag-and-drop if necessary.
 
-Character Items _not_ needing LoRAs must be lower in order than those needing LoRAs. Bypass any unused Character LoRA Groups in the workflow.
+    Character Items _not_ needing LoRAs must be lower in order than those needing LoRAs. Bypass any unused Character LoRA Groups in the workflow.
 
 6. Adjust bounding box sizes and placement directly on the workspace canvas.
 7. Click Export > **Apply to workflow**.
