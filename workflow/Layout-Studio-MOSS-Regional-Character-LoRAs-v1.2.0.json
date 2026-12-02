@@ -1,0 +1,4307 @@
+{
+  "id": "e8f30439-267f-45de-b260-db0d114b2c85",
+  "revision": 1,
+  "last_node_id": 182,
+  "last_link_id": 421,
+  "nodes": [
+    {
+      "id": 20,
+      "type": "MarkdownNote",
+      "pos": [
+        -2576.3258226378284,
+        -718.3542720854894
+      ],
+      "size": [
+        580,
+        630
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/MOSS-Image](https://huggingface.co/Comfy-Org/MOSS-Image)\n\n**diffusion_models**\n\n- [moss_image_sft_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors) (5.04 GB)\n\n**loras**\n\n- [8-steps-dmd2-lora.safetensors](https://huggingface.co/lodestones/Kromoss/blob/main/8-steps-dmd2-lora.safetensors) (1.19 GB)\n\n**text_encoders**\n\n- [qwen3.5_9b_w4a8_gptq.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors) (9.08 GB)\n\n**vae**\n\n- [flux2-vae_small.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors) (249.5 MB)\n\n**SAM**\n\n- [sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors](https://huggingface.co/Sparknight/sam3.1-int8-int4-convrot) (1.28 GB)\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 diffusion_models/\n│   │   └── moss_image_sft_int8_convrot.safetensors\n│   ├── 📂 loras/\n│   │   └── 8-steps-dmd2-lora.safetensors\n│   ├── 📂 text_encoders/\n│   │   └── qwen3.5_9b_w4a8_gptq.safetensors\n│   └── 📂 vae/\n│       └── flux2-vae_small.safetensors\n│   └── 📂 checkpoints/\n│       └── sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/comfyanonymous/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/comfyanonymous/workflow_templates/issues)\n"
+      ],
+      "widgets_values_named": {
+        "text": "Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/MOSS-Image](https://huggingface.co/Comfy-Org/MOSS-Image)\n\n**diffusion_models**\n\n- [moss_image_sft_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors) (5.04 GB)\n\n**loras**\n\n- [8-steps-dmd2-lora.safetensors](https://huggingface.co/lodestones/Kromoss/blob/main/8-steps-dmd2-lora.safetensors) (1.19 GB)\n\n**text_encoders**\n\n- [qwen3.5_9b_w4a8_gptq.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors) (9.08 GB)\n\n**vae**\n\n- [flux2-vae_small.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors) (249.5 MB)\n\n**SAM**\n\n- [sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors](https://huggingface.co/Sparknight/sam3.1-int8-int4-convrot) (1.28 GB)\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 diffusion_models/\n│   │   └── moss_image_sft_int8_convrot.safetensors\n│   ├── 📂 loras/\n│   │   └── 8-steps-dmd2-lora.safetensors\n│   ├── 📂 text_encoders/\n│   │   └── qwen3.5_9b_w4a8_gptq.safetensors\n│   └── 📂 vae/\n│       └── flux2-vae_small.safetensors\n│   └── 📂 checkpoints/\n│       └── sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/comfyanonymous/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/comfyanonymous/workflow_templates/issues)\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 29,
+      "type": "MarkdownNote",
+      "pos": [
+        -1951.890289998155,
+        -726.0631047969327
+      ],
+      "size": [
+        563.3187099731169,
+        786.087939314034
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "## MOSS-Image capabilities and limits\n\nSources: [USERGUIDE](https://github.com/OpenMOSS/MOSS-Image/blob/main/USERGUIDE.md), README, HF Base/SFT cards; cross-checked against community benchmark notes.\n\n### Resolution\n\n| Item | Official |\n|------|----------|\n| Recommended total pixels | **1M, 1.5M, or 2M** |\n| Extrapolation range | **0.25M (512×512) to 4M (~2K)** |\n| Aspect ratio | Arbitrary; width/height must be positive multiples of **16** |\n| This template default | 1024×1024 (~1M) |\n\n### Strengths\n\n- ~**5B** single-stream DiT (Muon); FLUX.2 small VAE; Qwen-family text encoder.\n- Strong bilingual English and Chinese text rendering and auto layout; JSON Layout control for text/objects; long prompts (~**4K** tokens); anime and photorealistic.\n- **SFT** clearer text grouping/layouts; **Base** has no post-training / CFG distillation (better for community LoRAs).\n- Inputs: natural language, tag sequences, JSON layout (layout is experimental). Prefer English (most training data); Chinese supported.\n\n### Limits / notes\n\n- Auto line breaks may not match intent — use `\\n` or real newlines for precise text.\n- Turning off SLG looks more realistic but can collapse details; official negative-branch skip layer **22** (24/26 also help). kijai notes SLG can overblow anime styles.\n- Recommended negative prompt: `nsfw, worst quality, bad anatomy, watermark, jpeg artifact`\n- If VRAM is tight, lower resolution or use Sequential / CPU offload.\n- When training LoRA yourself, **freeze the text encoder**.\n- License: Apache 2.0.\n\n---\n\n## Sampling official defaults\n\n| Setting | OpenMOSS official |\n|---------|-------------------|\n| Steps | 50 |\n| CFG | 3 |\n| Sampler | Euler |\n| Scheduler | simple |\n| Denoise | 1 |\n| Shift | 5 (model default) |\n\n### Community notes\n\n- **Skip layer guidance:** can overblow anime styles; no alternative values were suggested (template keeps official layer 22). You can check the detail settings inside the subgraph\n- **Shift:** adjust with ModelSamplingAuraFlow or ModelSamplingFlux — ModelSamplingSD3 uses a completely different scale. You can enter the subgraph to adjust it\n- **SFT banding:** experimental LoRA at about −0.5 strength: [moss_image_sft_lora_blocks_21_to_49…](https://huggingface.co/Kijai/MOSS-image_experimental/blob/main/loras/moss_image_sft_lora_blocks_21_to_49_rank_512_bf16.safetensors)\n"
+      ],
+      "widgets_values_named": {
+        "text": "## MOSS-Image capabilities and limits\n\nSources: [USERGUIDE](https://github.com/OpenMOSS/MOSS-Image/blob/main/USERGUIDE.md), README, HF Base/SFT cards; cross-checked against community benchmark notes.\n\n### Resolution\n\n| Item | Official |\n|------|----------|\n| Recommended total pixels | **1M, 1.5M, or 2M** |\n| Extrapolation range | **0.25M (512×512) to 4M (~2K)** |\n| Aspect ratio | Arbitrary; width/height must be positive multiples of **16** |\n| This template default | 1024×1024 (~1M) |\n\n### Strengths\n\n- ~**5B** single-stream DiT (Muon); FLUX.2 small VAE; Qwen-family text encoder.\n- Strong bilingual English and Chinese text rendering and auto layout; JSON Layout control for text/objects; long prompts (~**4K** tokens); anime and photorealistic.\n- **SFT** clearer text grouping/layouts; **Base** has no post-training / CFG distillation (better for community LoRAs).\n- Inputs: natural language, tag sequences, JSON layout (layout is experimental). Prefer English (most training data); Chinese supported.\n\n### Limits / notes\n\n- Auto line breaks may not match intent — use `\\n` or real newlines for precise text.\n- Turning off SLG looks more realistic but can collapse details; official negative-branch skip layer **22** (24/26 also help). kijai notes SLG can overblow anime styles.\n- Recommended negative prompt: `nsfw, worst quality, bad anatomy, watermark, jpeg artifact`\n- If VRAM is tight, lower resolution or use Sequential / CPU offload.\n- When training LoRA yourself, **freeze the text encoder**.\n- License: Apache 2.0.\n\n---\n\n## Sampling official defaults\n\n| Setting | OpenMOSS official |\n|---------|-------------------|\n| Steps | 50 |\n| CFG | 3 |\n| Sampler | Euler |\n| Scheduler | simple |\n| Denoise | 1 |\n| Shift | 5 (model default) |\n\n### Community notes\n\n- **Skip layer guidance:** can overblow anime styles; no alternative values were suggested (template keeps official layer 22). You can check the detail settings inside the subgraph\n- **Shift:** adjust with ModelSamplingAuraFlow or ModelSamplingFlux — ModelSamplingSD3 uses a completely different scale. You can enter the subgraph to adjust it\n- **SFT banding:** experimental LoRA at about −0.5 strength: [moss_image_sft_lora_blocks_21_to_49…](https://huggingface.co/Kijai/MOSS-image_experimental/blob/main/loras/moss_image_sft_lora_blocks_21_to_49_rank_512_bf16.safetensors)\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 33,
+      "type": "MarkdownNote",
+      "pos": [
+        -1216.5806529713307,
+        -903.8039393980529
+      ],
+      "size": [
+        465.57766969987676,
+        211.21537298041028
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "About this workflow",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# Regional Prompting for MOSS-Image with Character LoRAS + The Layout Studio\n\nby ℝ𝕖𝕩𝕠\n\n[GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras)\n\n**Pass 1** draws the scene in latent space and branches once through `Pass #1 Preview Decode` so `SAM3 Detect` can segment each character without extra VAE encode/decode loops on the background.\n\n**Passes 2–6** refine each character with its LoRA + prompt using a SAM 3 box-guided mask passed through `GrowMaskWithBlur` before `SetLatentNoiseMask`."
+      ],
+      "widgets_values_named": {
+        "text": "# Regional Prompting for MOSS-Image with Character LoRAS + The Layout Studio\n\nby ℝ𝕖𝕩𝕠\n\n[GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras)\n\n**Pass 1** draws the scene in latent space and branches once through `Pass #1 Preview Decode` so `SAM3 Detect` can segment each character without extra VAE encode/decode loops on the background.\n\n**Passes 2–6** refine each character with its LoRA + prompt using a SAM 3 box-guided mask passed through `GrowMaskWithBlur` before `SetLatentNoiseMask`."
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 45,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        601.2826331561405,
+        -125.17533912783006
+      ],
+      "size": [
+        348.1965106529783,
+        82
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 361
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            110
+          ]
+        }
+      ],
+      "title": "Character 1 LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "salome-v2-moss-image-epoch-10.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "salome-v2-moss-image-epoch-10.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 47,
+      "type": "CLIPTextEncode",
+      "pos": [
+        601.2826331561405,
+        9.060983339016333
+      ],
+      "size": [
+        350.6025884332198,
+        88
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 362
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 240
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            88
+          ]
+        }
+      ],
+      "title": "Character 1 Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 50,
+      "type": "SetLatentNoiseMask",
+      "pos": [
+        1049.9449537344217,
+        -51.72546613806179
+      ],
+      "size": [
+        270.7710964029329,
+        46.761648395084364
+      ],
+      "flags": {},
+      "order": 47,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 169
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 276
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            90
+          ]
+        }
+      ],
+      "title": "Character 1 Mask",
+      "properties": {
+        "Node name for S&R": "SetLatentNoiseMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 51,
+      "type": "KSampler",
+      "pos": [
+        1387.406516478061,
+        -9.880931025997082
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 48,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 110
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 88
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 341
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 90
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            214
+          ]
+        }
+      ],
+      "title": "Pass #2: inpaint Character 1",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        332567700281113,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        0.7
+      ],
+      "widgets_values_named": {
+        "seed": 332567700281113,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.7
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 54,
+      "type": "VAEDecode",
+      "pos": [
+        2015.010091528117,
+        349.53072579873594
+      ],
+      "size": [
+        220,
+        50
+      ],
+      "flags": {},
+      "order": 57,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 406
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 168
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            99
+          ]
+        }
+      ],
+      "title": "Final decode",
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 55,
+      "type": "SaveImage",
+      "pos": [
+        2274.6889280396626,
+        348.81106697826374
+      ],
+      "size": [
+        1172.1568810589697,
+        1004.4435501422984
+      ],
+      "flags": {},
+      "order": 58,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 99
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Final image (all passes)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "layout_studio_regional_loras"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "layout_studio_regional_loras"
+      }
+    },
+    {
+      "id": 63,
+      "type": "PreviewAny",
+      "pos": [
+        -535.0849460096848,
+        1308.4254885426892
+      ],
+      "size": [
+        382.5571432605376,
+        191.2524058222424
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 208
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "Boxes read (check)",
+      "properties": {
+        "Node name for S&R": "PreviewAny",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 89,
+      "type": "CLIPLoader",
+      "pos": [
+        -489.3213595571067,
+        -379.388366072199
+      ],
+      "size": [
+        374.7832444720407,
+        131.14884125998543
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            195,
+            321,
+            364
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "models": [
+          {
+            "name": "qwen3.5_9b_w4a8_gptq.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors",
+            "directory": "text_encoders"
+          }
+        ],
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen3.5_9b_w4a8_gptq.safetensors",
+        "moss_image",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+        "type": "moss_image",
+        "device": "default"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 90,
+      "type": "KSampler",
+      "pos": [
+        597.8115823053303,
+        -551.2965334984091
+      ],
+      "size": [
+        290,
+        290
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 157
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 196
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 318
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 156
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            169,
+            272
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        55746214514640,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 55746214514640,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 91,
+      "type": "VAELoader",
+      "pos": [
+        -1191.8105439366564,
+        377.03138167699825
+      ],
+      "size": [
+        350,
+        60
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            168,
+            273
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "models": [
+          {
+            "name": "flux2-vae_small.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors",
+            "directory": "vae"
+          }
+        ],
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "flux2-vae_small.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "flux2-vae_small.safetensors"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 94,
+      "type": "EmptyFlux2LatentImage",
+      "pos": [
+        -452.52780274914727,
+        650.3069038468145
+      ],
+      "size": [
+        300,
+        120
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 193
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 194
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            156
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyFlux2LatentImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 97,
+      "type": "SkipLayerGuidanceDiTSimple",
+      "pos": [
+        -489.3213595571067,
+        -818.0696791100627
+      ],
+      "size": [
+        375.37332172137485,
+        204.09922750665692
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "showAdvanced": true,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 252
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            158
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SkipLayerGuidanceDiTSimple",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "",
+        "22",
+        0,
+        0.5
+      ],
+      "widgets_values_named": {
+        "double_layers": "",
+        "single_layers": "22",
+        "start_percent": 0,
+        "end_percent": 0.5
+      }
+    },
+    {
+      "id": 98,
+      "type": "ComfySwitchNode",
+      "pos": [
+        -489.3213595571067,
+        -549.6141384651322
+      ],
+      "size": [
+        374.8145577107239,
+        105.86945925465989
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 253
+        },
+        {
+          "name": "on_true",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 158
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "MODEL",
+          "links": [
+            157,
+            365
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "switch": true
+      }
+    },
+    {
+      "id": 102,
+      "type": "LayoutStudioMOSSImageNode",
+      "pos": [
+        -1085.6837987926097,
+        676.961322593732
+      ],
+      "size": [
+        488.9770818335256,
+        817.8590533880442
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "JSON prompt",
+          "type": "STRING",
+          "links": [
+            205,
+            209
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            193,
+            201
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            194,
+            202
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LayoutStudioMOSSImageNode",
+        "cnr_id": "layout-studio-moss-image",
+        "ver": "unknown"
+      },
+      "widgets_values": [
+        "{\n  \"summary\": {\n    \"caption\": \"A professional cinematic poster on a dark obsidian background with bold metallic gold serif typography at the top, featuring two distinct anime-style characters side by side in front of a glowing cyan futuristic monolith and moody atmospheric haze: on the left, a blue-haired moth-hybrid girl with iridescent blue-purple wings and dark blue outfit, and on the right, a black-bobbed girl in a light green dress with red trim singing into a vintage microphone under a warm spotlight.\",\n    \"meta\": [\n      \"poster\"\n    ],\n    \"canvas\": \"single\"\n  },\n  \"items\": [\n    {\n      \"label\": \"character\",\n      \"caption\": \"86_(nononononoway), The scene is rendered in the nononononoway style characterized by its hyper-detailed glossy textures dramatic lighting and surreal elements. Painterly anime illustration with semi-realistic cel shading with soft painterly light and shadow, dramatic overcast atmospheric lighting, intricate detailed linework cinematic wide composition with strong scale contrast moody desaturated tones, high-detail digital illustration. mothgirlnono, a human moth hybrid girl named Mothgirlnono. Mothgirlnono has large translucent butterfly wings colored with iridescent blues and purples and silvers. She has long teal-blue hair and blue eyes. She wears a dark blue t-shirt and blue cargo shorts. Mothgirlnono has two large furry blue moth antennae extending from the top of her head. Steeel handcuffs dangle from each of Mothgirlnono's wrists and ankles. She wears baggy dark blue cargo pants with a red research lab armband on one arm. Her light blue wings are partially spread for balance, the translucent membranes revealing a network of darker blue veins radiating from the wing base. Her pale carapace skin shows visible cracks along her knuckles and wrists. Her prism-like eyes, filled with swirling colors of amber, turquoise, and violet, focus intently on the viewer. She wears a dark blue seifuku jacket with white piping along the collar and cuffs, combined with baggy blue cargo pants featuring dangling straps with metal buckles. The red armband on her left arm displays black text reading \\\"LAB-7\\\" in blocky capital letters.\",\n      \"bbox\": [\n        -464,\n        -480,\n        476,\n        -160\n      ]\n    },\n    {\n      \"label\": \"character\",\n      \"caption\": \"An anime-style illustration of kiisa, a girl, shown from the thighs up from the front, singing into a vintage silver microphone, her eyes half closed. She has a soulful expression, fine, tapered eyebrows arch slightly above her half-closed eyes, and her short, straight black hair falls just past the chin in a blunt bob, with a few wisps softly framing her temples and jawline. A vibrant red camellia, with a single green leaf, is tucked behind her right ear. A single warm spotlight from above lights her, with smoke drifting through the beam. She wears a loose, light green off-shoulder dress that shows one shoulder. It has wide short sleeves, a gathered waist just under the chest and a short flared skirt. The neckline, sleeve edges, and hem are finished with red piping that matches the red flower in her hair.\",\n      \"bbox\": [\n        -464,\n        160,\n        480,\n        480\n      ]\n    },\n    {\n      \"label\": \"text\",\n      \"text\": \"MOSS-IMAGE\",\n      \"caption\": \"bold metallic gold serif typography\",\n      \"bbox\": [\n        -496,\n        -464,\n        -336,\n        464\n      ]\n    },\n    {\n      \"label\": \"object\",\n      \"caption\": \"In the background, a futuristic obsidian monolith glowing with neon cyan energy\",\n      \"bbox\": [\n        -150,\n        -300,\n        450,\n        300\n      ]\n    }\n  ],\n  \"bbox_coord_space\": \"abs_centralized\",\n  \"bbox_format\": \"yxyx\"\n}",
+        1024,
+        1024,
+        null
+      ],
+      "widgets_values_named": {
+        "JSON prompt": "{\n  \"summary\": {\n    \"caption\": \"A professional cinematic poster on a dark obsidian background with bold metallic gold serif typography at the top, featuring two distinct anime-style characters side by side in front of a glowing cyan futuristic monolith and moody atmospheric haze: on the left, a blue-haired moth-hybrid girl with iridescent blue-purple wings and dark blue outfit, and on the right, a black-bobbed girl in a light green dress with red trim singing into a vintage microphone under a warm spotlight.\",\n    \"meta\": [\n      \"poster\"\n    ],\n    \"canvas\": \"single\"\n  },\n  \"items\": [\n    {\n      \"label\": \"character\",\n      \"caption\": \"86_(nononononoway), The scene is rendered in the nononononoway style characterized by its hyper-detailed glossy textures dramatic lighting and surreal elements. Painterly anime illustration with semi-realistic cel shading with soft painterly light and shadow, dramatic overcast atmospheric lighting, intricate detailed linework cinematic wide composition with strong scale contrast moody desaturated tones, high-detail digital illustration. mothgirlnono, a human moth hybrid girl named Mothgirlnono. Mothgirlnono has large translucent butterfly wings colored with iridescent blues and purples and silvers. She has long teal-blue hair and blue eyes. She wears a dark blue t-shirt and blue cargo shorts. Mothgirlnono has two large furry blue moth antennae extending from the top of her head. Steeel handcuffs dangle from each of Mothgirlnono's wrists and ankles. She wears baggy dark blue cargo pants with a red research lab armband on one arm. Her light blue wings are partially spread for balance, the translucent membranes revealing a network of darker blue veins radiating from the wing base. Her pale carapace skin shows visible cracks along her knuckles and wrists. Her prism-like eyes, filled with swirling colors of amber, turquoise, and violet, focus intently on the viewer. She wears a dark blue seifuku jacket with white piping along the collar and cuffs, combined with baggy blue cargo pants featuring dangling straps with metal buckles. The red armband on her left arm displays black text reading \\\"LAB-7\\\" in blocky capital letters.\",\n      \"bbox\": [\n        -464,\n        -480,\n        476,\n        -160\n      ]\n    },\n    {\n      \"label\": \"character\",\n      \"caption\": \"An anime-style illustration of kiisa, a girl, shown from the thighs up from the front, singing into a vintage silver microphone, her eyes half closed. She has a soulful expression, fine, tapered eyebrows arch slightly above her half-closed eyes, and her short, straight black hair falls just past the chin in a blunt bob, with a few wisps softly framing her temples and jawline. A vibrant red camellia, with a single green leaf, is tucked behind her right ear. A single warm spotlight from above lights her, with smoke drifting through the beam. She wears a loose, light green off-shoulder dress that shows one shoulder. It has wide short sleeves, a gathered waist just under the chest and a short flared skirt. The neckline, sleeve edges, and hem are finished with red piping that matches the red flower in her hair.\",\n      \"bbox\": [\n        -464,\n        160,\n        480,\n        480\n      ]\n    },\n    {\n      \"label\": \"text\",\n      \"text\": \"MOSS-IMAGE\",\n      \"caption\": \"bold metallic gold serif typography\",\n      \"bbox\": [\n        -496,\n        -464,\n        -336,\n        464\n      ]\n    },\n    {\n      \"label\": \"object\",\n      \"caption\": \"In the background, a futuristic obsidian monolith glowing with neon cyan energy\",\n      \"bbox\": [\n        -150,\n        -300,\n        450,\n        300\n      ]\n    }\n  ],\n  \"bbox_coord_space\": \"abs_centralized\",\n  \"bbox_format\": \"yxyx\"\n}",
+        "width": 1024,
+        "height": 1024,
+        "Open Layout Studio": null
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 103,
+      "type": "CLIPTextEncode",
+      "pos": [
+        572.4475861087789,
+        -724.905725378314
+      ],
+      "size": [
+        346.7815064995855,
+        115.89936658442787
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 195
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 209
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            196
+          ]
+        }
+      ],
+      "title": "Global Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 104,
+      "type": "MOSSLayoutCharacterMasksNode",
+      "pos": [
+        -550.8526675620179,
+        859.3794812222026
+      ],
+      "size": [
+        400,
+        384
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "json_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "json_prompt"
+          },
+          "link": 205
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 201
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 202
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Char. 1 Prompt",
+          "type": "STRING",
+          "links": [
+            240
+          ]
+        },
+        {
+          "name": "Char. 1 bbox",
+          "type": "BOUNDING_BOX",
+          "links": [
+            308
+          ]
+        },
+        {
+          "name": "Char. 2 Prompt",
+          "type": "STRING",
+          "links": [
+            241
+          ]
+        },
+        {
+          "name": "Char. 2 bbox",
+          "type": "BOUNDING_BOX",
+          "links": [
+            309
+          ]
+        },
+        {
+          "name": "Char. 3 Prompt",
+          "type": "STRING",
+          "links": [
+            401
+          ]
+        },
+        {
+          "name": "Char. 3 bbox",
+          "type": "BOUNDING_BOX",
+          "links": [
+            402
+          ]
+        },
+        {
+          "name": "Char. 4 Prompt",
+          "type": "STRING",
+          "links": [
+            411
+          ]
+        },
+        {
+          "name": "Char. 4 bbox",
+          "type": "BOUNDING_BOX",
+          "links": [
+            412
+          ]
+        },
+        {
+          "name": "Char. 5 Prompt",
+          "type": "STRING",
+          "links": [
+            418
+          ]
+        },
+        {
+          "name": "Char. 5 bbox",
+          "type": "BOUNDING_BOX",
+          "links": [
+            419
+          ]
+        },
+        {
+          "name": "Info",
+          "type": "STRING",
+          "links": [
+            208
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MOSSLayoutCharacterMasksNode",
+        "aux_id": null,
+        "ver": "unknown"
+      },
+      "widgets_values": [
+        "{}",
+        1024,
+        1024
+      ],
+      "widgets_values_named": {
+        "json_prompt": "{}",
+        "width": 1024,
+        "height": 1024
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 106,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -489.3213595571067,
+        -183.88321167394037
+      ],
+      "size": [
+        378.5721956737867,
+        88
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 321
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            318,
+            363
+          ]
+        }
+      ],
+      "title": "Negative prompt (all character passes)",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "worst quality, bad anatomy, watermark, jpeg artifact"
+      ],
+      "widgets_values_named": {
+        "text": "worst quality, bad anatomy, watermark, jpeg artifact"
+      }
+    },
+    {
+      "id": 107,
+      "type": "KSampler",
+      "pos": [
+        1385.7318543777003,
+        584.0986474078505
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 50,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 211
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 212
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 342
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 213
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            403
+          ]
+        }
+      ],
+      "title": "Pass #3: inpaint Character 2",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        305035344502083,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        0.7
+      ],
+      "widgets_values_named": {
+        "seed": 305035344502083,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.7
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 108,
+      "type": "CLIPTextEncode",
+      "pos": [
+        599.6079710557785,
+        604.9115796605184
+      ],
+      "size": [
+        345.1651009562637,
+        88
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 335
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 241
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            212
+          ]
+        }
+      ],
+      "title": "Character 2 Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 109,
+      "type": "SetLatentNoiseMask",
+      "pos": [
+        1048.2702916340593,
+        539.9908038619184
+      ],
+      "size": [
+        274.75118806043884,
+        46
+      ],
+      "flags": {},
+      "order": 49,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 214
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 279
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            213
+          ]
+        }
+      ],
+      "title": "Character 2 Mask",
+      "properties": {
+        "Node name for S&R": "SetLatentNoiseMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 110,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        599.6079710557785,
+        470.17861229024504
+      ],
+      "size": [
+        348.1965106529783,
+        82
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 328
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            211
+          ]
+        }
+      ],
+      "title": "Character 2 LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Beka Moss.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "Beka Moss.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 117,
+      "type": "UNETLoader",
+      "pos": [
+        -1206.0997998707555,
+        -588.1051120654901
+      ],
+      "size": [
+        458.0464651750258,
+        91.9886141309737
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            250
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "models": [
+          {
+            "name": "moss_image_sft_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_base_int8_convrot.safetensors",
+            "directory": "diffusion_models"
+          }
+        ],
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "moss_image_sft_turbo_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "moss_image_sft_turbo_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 118,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -1212.4294967336762,
+        -177.37340248009974
+      ],
+      "size": [
+        456.50354972709204,
+        82
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 249
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            252,
+            253
+          ]
+        }
+      ],
+      "title": "Global LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "8-steps-dmd2-lora.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "8-steps-dmd2-lora.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 119,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -1206.0997998707555,
+        -444.05195462230614
+      ],
+      "size": [
+        456.37499404585674,
+        82
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 250
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            251
+          ]
+        }
+      ],
+      "title": "Global LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "8-steps-dmd2-lora.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "8-steps-dmd2-lora.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 120,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -1206.0997998707555,
+        -309.9874113100962
+      ],
+      "size": [
+        454.9978174999586,
+        82
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 251
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            249
+          ]
+        }
+      ],
+      "title": "Global LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "8-steps-dmd2-lora.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "8-steps-dmd2-lora.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 129,
+      "type": "VAEDecode",
+      "pos": [
+        -580.5699383508024,
+        232.58472704482935
+      ],
+      "size": [
+        337.02034170280865,
+        46
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 272
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 273
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            346
+          ]
+        }
+      ],
+      "title": "Pass #1 Preview Decode (for SAM 3)",
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 135,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        1049.9449537344217,
+        81.70808514450195
+      ],
+      "size": [
+        273.9047040967861,
+        246
+      ],
+      "flags": {},
+      "order": 42,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 297
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            276
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Grow & Feather (Char. 1)",
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.5"
+      },
+      "widgets_values": [
+        8,
+        0,
+        true,
+        false,
+        4,
+        1,
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "expand": 8,
+        "incremental_expandrate": 0,
+        "tapered_corners": true,
+        "flip_input": false,
+        "blur_radius": 4,
+        "lerp_alpha": 1,
+        "decay_factor": 1,
+        "fill_holes": true
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 136,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        1048.2702916340593,
+        668.657673177422
+      ],
+      "size": [
+        278.68766472073605,
+        249.74796807558073
+      ],
+      "flags": {},
+      "order": 43,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 299
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            279
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Grow & Feather (Char. 2)",
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.5"
+      },
+      "widgets_values": [
+        8,
+        0,
+        true,
+        false,
+        4,
+        1,
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "expand": 8,
+        "incremental_expandrate": 0,
+        "tapered_corners": true,
+        "flip_input": false,
+        "blur_radius": 4,
+        "lerp_alpha": 1,
+        "decay_factor": 1,
+        "fill_holes": true
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 141,
+      "type": "SAM3_Detect",
+      "pos": [
+        601.2826331561405,
+        149.29730580586246
+      ],
+      "size": [
+        354.37645072973635,
+        206
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 353
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 347
+        },
+        {
+          "name": "conditioning",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "bboxes",
+          "shape": 7,
+          "type": "BOUNDING_BOX",
+          "link": 308
+        },
+        {
+          "name": "positive_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "negative_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "links": [
+            297
+          ]
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SAM3_Detect",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        0.4,
+        3,
+        false
+      ],
+      "widgets_values_named": {
+        "threshold": 0.4,
+        "refine_iterations": 3,
+        "individual_masks": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 142,
+      "type": "SAM3_Detect",
+      "pos": [
+        599.6079710557785,
+        745.6445470307912
+      ],
+      "size": [
+        346.47393358604495,
+        206
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 354
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 348
+        },
+        {
+          "name": "conditioning",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "bboxes",
+          "shape": 7,
+          "type": "BOUNDING_BOX",
+          "link": 309
+        },
+        {
+          "name": "positive_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "negative_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "links": [
+            299
+          ]
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SAM3_Detect",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        0.4,
+        3,
+        false
+      ],
+      "widgets_values_named": {
+        "threshold": 0.4,
+        "refine_iterations": 3,
+        "individual_masks": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 146,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -724.211630841969,
+        88.16088125347702
+      ],
+      "size": [
+        614.890219983195,
+        98
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            352
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": null
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": null
+        }
+      ],
+      "title": "Load SAM Model",
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        "sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 149,
+      "type": "Reroute",
+      "pos": [
+        208.4239020652297,
+        902.8363849668801
+      ],
+      "size": [
+        82,
+        26
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 365
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            328,
+            361,
+            396,
+            407,
+            413
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 151,
+      "type": "Reroute",
+      "pos": [
+        208.4239020652297,
+        949.7165201080234
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 364
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            335,
+            362,
+            397,
+            408,
+            414
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 153,
+      "type": "Reroute",
+      "pos": [
+        208.4239020652297,
+        996.5966552491661
+      ],
+      "size": [
+        140.8,
+        26
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 363
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            341,
+            342,
+            398,
+            420,
+            421
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 154,
+      "type": "Reroute",
+      "pos": [
+        208.4239020652297,
+        1090.3569255314526
+      ],
+      "size": [
+        82,
+        26
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 346
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            347,
+            348,
+            399,
+            410,
+            417
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 155,
+      "type": "Reroute",
+      "pos": [
+        208.4239020652297,
+        1043.4767903903094
+      ],
+      "size": [
+        82,
+        26
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 352
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            353,
+            354,
+            400,
+            415,
+            416
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 156,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        601.9524920705865,
+        1207.914712855653
+      ],
+      "size": [
+        348.1965106529783,
+        82
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 396
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            368
+          ]
+        }
+      ],
+      "title": "Character 3 LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Beka Moss.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "Beka Moss.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 157,
+      "type": "CLIPTextEncode",
+      "pos": [
+        601.9524920705865,
+        1342.6476802259276
+      ],
+      "size": [
+        345.1651009562637,
+        88
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 397
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 401
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            369
+          ]
+        }
+      ],
+      "title": "Character 3 Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 158,
+      "type": "SAM3_Detect",
+      "pos": [
+        601.9524920705865,
+        1483.380647596201
+      ],
+      "size": [
+        346.47393358604495,
+        206
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 400
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 399
+        },
+        {
+          "name": "conditioning",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "bboxes",
+          "shape": 7,
+          "type": "BOUNDING_BOX",
+          "link": 402
+        },
+        {
+          "name": "positive_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "negative_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "links": [
+            367
+          ]
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SAM3_Detect",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        0.4,
+        3,
+        false
+      ],
+      "widgets_values_named": {
+        "threshold": 0.4,
+        "refine_iterations": 3,
+        "individual_masks": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 159,
+      "type": "SetLatentNoiseMask",
+      "pos": [
+        1050.6148126488667,
+        1277.7269044273269
+      ],
+      "size": [
+        274.75118806043884,
+        46
+      ],
+      "flags": {},
+      "order": 51,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 403
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 366
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            370
+          ]
+        }
+      ],
+      "title": "Character 3 Mask",
+      "properties": {
+        "Node name for S&R": "SetLatentNoiseMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 160,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        1050.6148126488667,
+        1406.3937737428316
+      ],
+      "size": [
+        278.68766472073605,
+        249.74796807558073
+      ],
+      "flags": {},
+      "order": 44,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 367
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            366
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "Grow & Feather (Char. 3)",
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.5"
+      },
+      "widgets_values": [
+        8,
+        0,
+        true,
+        false,
+        4,
+        1,
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "expand": 8,
+        "incremental_expandrate": 0,
+        "tapered_corners": true,
+        "flip_input": false,
+        "blur_radius": 4,
+        "lerp_alpha": 1,
+        "decay_factor": 1,
+        "fill_holes": true
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 161,
+      "type": "KSampler",
+      "pos": [
+        1388.076375392507,
+        1321.8347479732597
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 52,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 368
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 369
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 398
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 370
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            404
+          ]
+        }
+      ],
+      "title": "Pass #4: inpaint Character 3",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        9730264985230,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        0.7
+      ],
+      "widgets_values_named": {
+        "seed": 9730264985230,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.7
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 162,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        1051.351793847559,
+        2017.1158794421476
+      ],
+      "size": [
+        278.68766472073605,
+        249.74796807558073
+      ],
+      "flags": {},
+      "order": 45,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 380
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            384
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "Grow & Feather (Char. 4)",
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.5"
+      },
+      "widgets_values": [
+        8,
+        0,
+        true,
+        false,
+        4,
+        1,
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "expand": 8,
+        "incremental_expandrate": 0,
+        "tapered_corners": true,
+        "flip_input": false,
+        "blur_radius": 4,
+        "lerp_alpha": 1,
+        "decay_factor": 1,
+        "fill_holes": true
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 163,
+      "type": "KSampler",
+      "pos": [
+        1388.8133565912,
+        1932.5568536725757
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 54,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 381
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 382
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 420
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 383
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            405
+          ]
+        }
+      ],
+      "title": "Pass #5: inpaint Character 4",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        360324489645285,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        0.7
+      ],
+      "widgets_values_named": {
+        "seed": 360324489645285,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.7
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 164,
+      "type": "CLIPTextEncode",
+      "pos": [
+        602.6894732692792,
+        1953.3697859252436
+      ],
+      "size": [
+        345.1651009562637,
+        88
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 408
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 411
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            382
+          ]
+        }
+      ],
+      "title": "Character 4 Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 165,
+      "type": "SAM3_Detect",
+      "pos": [
+        601.2820922884209,
+        2092.2262149523403
+      ],
+      "size": [
+        346.47393358604495,
+        206
+      ],
+      "flags": {},
+      "order": 40,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 415
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 410
+        },
+        {
+          "name": "conditioning",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "bboxes",
+          "shape": 7,
+          "type": "BOUNDING_BOX",
+          "link": 412
+        },
+        {
+          "name": "positive_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "negative_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "links": [
+            380
+          ]
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SAM3_Detect",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        0.4,
+        3,
+        false
+      ],
+      "widgets_values_named": {
+        "threshold": 0.4,
+        "refine_iterations": 3,
+        "individual_masks": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 166,
+      "type": "SetLatentNoiseMask",
+      "pos": [
+        1051.351793847559,
+        1888.4490101266433
+      ],
+      "size": [
+        274.75118806043884,
+        46
+      ],
+      "flags": {},
+      "order": 53,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 404
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 384
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            383
+          ]
+        }
+      ],
+      "title": "Character 4 Mask",
+      "properties": {
+        "Node name for S&R": "SetLatentNoiseMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 167,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        602.6894732692792,
+        1818.6368185549704
+      ],
+      "size": [
+        348.1965106529783,
+        82
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 407
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            381
+          ]
+        }
+      ],
+      "title": "Character 4 LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Beka Moss.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "Beka Moss.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 168,
+      "type": "GrowMaskWithBlur",
+      "pos": [
+        1054.8619663008028,
+        2628.5688191760623
+      ],
+      "size": [
+        278.68766472073605,
+        249.74796807558073
+      ],
+      "flags": {},
+      "order": 46,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 385
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            389
+          ]
+        },
+        {
+          "name": "mask_inverted",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "Grow & Feather (Char. 5)",
+      "properties": {
+        "Node name for S&R": "GrowMaskWithBlur",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.5"
+      },
+      "widgets_values": [
+        8,
+        0,
+        true,
+        false,
+        4,
+        1,
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "expand": 8,
+        "incremental_expandrate": 0,
+        "tapered_corners": true,
+        "flip_input": false,
+        "blur_radius": 4,
+        "lerp_alpha": 1,
+        "decay_factor": 1,
+        "fill_holes": true
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 169,
+      "type": "KSampler",
+      "pos": [
+        1392.3235290444422,
+        2544.00979340649
+      ],
+      "size": [
+        300,
+        262
+      ],
+      "flags": {},
+      "order": 56,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 386
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 387
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 421
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 388
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            406
+          ]
+        }
+      ],
+      "title": "Pass #6: inpaint Character 5",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        773083417804090,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        0.7
+      ],
+      "widgets_values_named": {
+        "seed": 773083417804090,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.7
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 170,
+      "type": "CLIPTextEncode",
+      "pos": [
+        607.3685642273074,
+        2563.653872011418
+      ],
+      "size": [
+        345.1651009562637,
+        88
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 414
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 418
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            387
+          ]
+        }
+      ],
+      "title": "Character 5 Prompt",
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "text": ""
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 171,
+      "type": "SAM3_Detect",
+      "pos": [
+        606.1996457225239,
+        2705.5556930294315
+      ],
+      "size": [
+        346.47393358604495,
+        206
+      ],
+      "flags": {},
+      "order": 41,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 416
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 417
+        },
+        {
+          "name": "conditioning",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "bboxes",
+          "shape": 7,
+          "type": "BOUNDING_BOX",
+          "link": 419
+        },
+        {
+          "name": "positive_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "negative_coords",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "masks",
+          "type": "MASK",
+          "links": [
+            385
+          ]
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SAM3_Detect",
+        "cnr_id": "comfy-core",
+        "ver": "0.45.0"
+      },
+      "widgets_values": [
+        0.4,
+        3,
+        false
+      ],
+      "widgets_values_named": {
+        "threshold": 0.4,
+        "refine_iterations": 3,
+        "individual_masks": false
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 172,
+      "type": "SetLatentNoiseMask",
+      "pos": [
+        1054.8619663008028,
+        2499.901949860558
+      ],
+      "size": [
+        274.75118806043884,
+        46
+      ],
+      "flags": {},
+      "order": 55,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 405
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 389
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            388
+          ]
+        }
+      ],
+      "title": "Character 5 Mask",
+      "properties": {
+        "Node name for S&R": "SetLatentNoiseMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 173,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        606.1996457225239,
+        2430.089758288885
+      ],
+      "size": [
+        348.1965106529783,
+        82
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 413
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            386
+          ]
+        }
+      ],
+      "title": "Character 5 LoRA",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Beka Moss.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "Beka Moss.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 181,
+      "type": "MarkdownNote",
+      "pos": [
+        -82.58049354990334,
+        -847.8194255731547
+      ],
+      "size": [
+        370.64742255643944,
+        116.61662582400925
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Skip or leave SkipLayerGuidanceDiTSimple",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Some in the MOSS-Image user community claim MOSS-Image renders anime better if SkipLayerGuidanceDiTSimple is deactivated.\n\nYou can optionally turn off SkipLayerGuidanceDiTSimple by changing the If/Else Switch to `false`."
+      ],
+      "widgets_values_named": {
+        "text": "Some in the MOSS-Image user community claim MOSS-Image renders anime better if SkipLayerGuidanceDiTSimple is deactivated.\n\nYou can optionally turn off SkipLayerGuidanceDiTSimple by changing the If/Else Switch to `false`."
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 182,
+      "type": "MarkdownNote",
+      "pos": [
+        583.0519719166687,
+        1023.2920688422346
+      ],
+      "size": [
+        719.7715555982493,
+        88
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "PLEASE NOTE",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.42.5",
+        "Node name for S&R": "MarkdownNote",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# Be sure to bypass any unused Character LoRA Groups."
+      ],
+      "widgets_values_named": {
+        "text": "# Be sure to bypass any unused Character LoRA Groups."
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    }
+  ],
+  "links": [
+    [
+      88,
+      47,
+      0,
+      51,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      90,
+      50,
+      0,
+      51,
+      3,
+      "LATENT"
+    ],
+    [
+      99,
+      54,
+      0,
+      55,
+      0,
+      "IMAGE"
+    ],
+    [
+      110,
+      45,
+      0,
+      51,
+      0,
+      "MODEL"
+    ],
+    [
+      156,
+      94,
+      0,
+      90,
+      3,
+      "LATENT"
+    ],
+    [
+      157,
+      98,
+      0,
+      90,
+      0,
+      "MODEL"
+    ],
+    [
+      158,
+      97,
+      0,
+      98,
+      1,
+      "MODEL"
+    ],
+    [
+      168,
+      91,
+      0,
+      54,
+      1,
+      "VAE"
+    ],
+    [
+      169,
+      90,
+      0,
+      50,
+      0,
+      "LATENT"
+    ],
+    [
+      193,
+      102,
+      1,
+      94,
+      0,
+      "INT"
+    ],
+    [
+      194,
+      102,
+      2,
+      94,
+      1,
+      "INT"
+    ],
+    [
+      195,
+      89,
+      0,
+      103,
+      0,
+      "CLIP"
+    ],
+    [
+      196,
+      103,
+      0,
+      90,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      208,
+      104,
+      10,
+      63,
+      0,
+      "STRING"
+    ],
+    [
+      209,
+      102,
+      0,
+      103,
+      1,
+      "STRING"
+    ],
+    [
+      211,
+      110,
+      0,
+      107,
+      0,
+      "MODEL"
+    ],
+    [
+      212,
+      108,
+      0,
+      107,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      213,
+      109,
+      0,
+      107,
+      3,
+      "LATENT"
+    ],
+    [
+      214,
+      51,
+      0,
+      109,
+      0,
+      "LATENT"
+    ],
+    [
+      240,
+      104,
+      0,
+      47,
+      1,
+      "STRING"
+    ],
+    [
+      241,
+      104,
+      2,
+      108,
+      1,
+      "STRING"
+    ],
+    [
+      249,
+      120,
+      0,
+      118,
+      0,
+      "MODEL"
+    ],
+    [
+      250,
+      117,
+      0,
+      119,
+      0,
+      "MODEL"
+    ],
+    [
+      251,
+      119,
+      0,
+      120,
+      0,
+      "MODEL"
+    ],
+    [
+      252,
+      118,
+      0,
+      97,
+      0,
+      "MODEL"
+    ],
+    [
+      253,
+      118,
+      0,
+      98,
+      0,
+      "MODEL"
+    ],
+    [
+      272,
+      90,
+      0,
+      129,
+      0,
+      "LATENT"
+    ],
+    [
+      273,
+      91,
+      0,
+      129,
+      1,
+      "VAE"
+    ],
+    [
+      276,
+      135,
+      0,
+      50,
+      1,
+      "MASK"
+    ],
+    [
+      279,
+      136,
+      0,
+      109,
+      1,
+      "MASK"
+    ],
+    [
+      297,
+      141,
+      0,
+      135,
+      0,
+      "MASK"
+    ],
+    [
+      299,
+      142,
+      0,
+      136,
+      0,
+      "MASK"
+    ],
+    [
+      308,
+      104,
+      1,
+      141,
+      3,
+      "BOUNDING_BOX"
+    ],
+    [
+      309,
+      104,
+      3,
+      142,
+      3,
+      "BOUNDING_BOX"
+    ],
+    [
+      205,
+      102,
+      0,
+      104,
+      0,
+      "STRING"
+    ],
+    [
+      201,
+      102,
+      1,
+      104,
+      1,
+      "INT"
+    ],
+    [
+      202,
+      102,
+      2,
+      104,
+      2,
+      "INT"
+    ],
+    [
+      318,
+      106,
+      0,
+      90,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      321,
+      89,
+      0,
+      106,
+      0,
+      "CLIP"
+    ],
+    [
+      328,
+      149,
+      0,
+      110,
+      0,
+      "MODEL"
+    ],
+    [
+      335,
+      151,
+      0,
+      108,
+      0,
+      "CLIP"
+    ],
+    [
+      341,
+      153,
+      0,
+      51,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      342,
+      153,
+      0,
+      107,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      346,
+      129,
+      0,
+      154,
+      0,
+      "IMAGE"
+    ],
+    [
+      347,
+      154,
+      0,
+      141,
+      1,
+      "IMAGE"
+    ],
+    [
+      348,
+      154,
+      0,
+      142,
+      1,
+      "IMAGE"
+    ],
+    [
+      352,
+      146,
+      0,
+      155,
+      0,
+      "MODEL"
+    ],
+    [
+      353,
+      155,
+      0,
+      141,
+      0,
+      "MODEL"
+    ],
+    [
+      354,
+      155,
+      0,
+      142,
+      0,
+      "MODEL"
+    ],
+    [
+      361,
+      149,
+      0,
+      45,
+      0,
+      "MODEL"
+    ],
+    [
+      362,
+      151,
+      0,
+      47,
+      0,
+      "CLIP"
+    ],
+    [
+      363,
+      106,
+      0,
+      153,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      364,
+      89,
+      0,
+      151,
+      0,
+      "CLIP"
+    ],
+    [
+      365,
+      98,
+      0,
+      149,
+      0,
+      "MODEL"
+    ],
+    [
+      366,
+      160,
+      0,
+      159,
+      1,
+      "MASK"
+    ],
+    [
+      367,
+      158,
+      0,
+      160,
+      0,
+      "MASK"
+    ],
+    [
+      368,
+      156,
+      0,
+      161,
+      0,
+      "MODEL"
+    ],
+    [
+      369,
+      157,
+      0,
+      161,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      370,
+      159,
+      0,
+      161,
+      3,
+      "LATENT"
+    ],
+    [
+      380,
+      165,
+      0,
+      162,
+      0,
+      "MASK"
+    ],
+    [
+      381,
+      167,
+      0,
+      163,
+      0,
+      "MODEL"
+    ],
+    [
+      382,
+      164,
+      0,
+      163,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      383,
+      166,
+      0,
+      163,
+      3,
+      "LATENT"
+    ],
+    [
+      384,
+      162,
+      0,
+      166,
+      1,
+      "MASK"
+    ],
+    [
+      385,
+      171,
+      0,
+      168,
+      0,
+      "MASK"
+    ],
+    [
+      386,
+      173,
+      0,
+      169,
+      0,
+      "MODEL"
+    ],
+    [
+      387,
+      170,
+      0,
+      169,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      388,
+      172,
+      0,
+      169,
+      3,
+      "LATENT"
+    ],
+    [
+      389,
+      168,
+      0,
+      172,
+      1,
+      "MASK"
+    ],
+    [
+      396,
+      149,
+      0,
+      156,
+      0,
+      "MODEL"
+    ],
+    [
+      397,
+      151,
+      0,
+      157,
+      0,
+      "CLIP"
+    ],
+    [
+      398,
+      153,
+      0,
+      161,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      399,
+      154,
+      0,
+      158,
+      1,
+      "IMAGE"
+    ],
+    [
+      400,
+      155,
+      0,
+      158,
+      0,
+      "MODEL"
+    ],
+    [
+      401,
+      104,
+      4,
+      157,
+      1,
+      "STRING"
+    ],
+    [
+      402,
+      104,
+      5,
+      158,
+      3,
+      "BOUNDING_BOX"
+    ],
+    [
+      403,
+      107,
+      0,
+      159,
+      0,
+      "LATENT"
+    ],
+    [
+      404,
+      161,
+      0,
+      166,
+      0,
+      "LATENT"
+    ],
+    [
+      405,
+      163,
+      0,
+      172,
+      0,
+      "LATENT"
+    ],
+    [
+      406,
+      169,
+      0,
+      54,
+      0,
+      "LATENT"
+    ],
+    [
+      407,
+      149,
+      0,
+      167,
+      0,
+      "MODEL"
+    ],
+    [
+      408,
+      151,
+      0,
+      164,
+      0,
+      "CLIP"
+    ],
+    [
+      410,
+      154,
+      0,
+      165,
+      1,
+      "IMAGE"
+    ],
+    [
+      411,
+      104,
+      6,
+      164,
+      1,
+      "STRING"
+    ],
+    [
+      412,
+      104,
+      7,
+      165,
+      3,
+      "BOUNDING_BOX"
+    ],
+    [
+      413,
+      149,
+      0,
+      173,
+      0,
+      "MODEL"
+    ],
+    [
+      414,
+      151,
+      0,
+      170,
+      0,
+      "CLIP"
+    ],
+    [
+      415,
+      155,
+      0,
+      165,
+      0,
+      "MODEL"
+    ],
+    [
+      416,
+      155,
+      0,
+      171,
+      0,
+      "MODEL"
+    ],
+    [
+      417,
+      154,
+      0,
+      171,
+      1,
+      "IMAGE"
+    ],
+    [
+      418,
+      104,
+      8,
+      170,
+      1,
+      "STRING"
+    ],
+    [
+      419,
+      104,
+      9,
+      171,
+      3,
+      "BOUNDING_BOX"
+    ],
+    [
+      420,
+      153,
+      0,
+      163,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      421,
+      153,
+      0,
+      169,
+      2,
+      "CONDITIONING"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 5,
+      "title": "The Layout Studio & Adapter",
+      "bounding": [
+        -1181.9755186270454,
+        512.2833382543712,
+        1091.6330854003804,
+        1084.7614284170013
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "Global settings",
+      "bounding": [
+        -499.32135955710675,
+        -888.0696791100638,
+        398.5721956737867,
+        802.186467436123
+      ],
+      "flags": {}
+    },
+    {
+      "id": 9,
+      "title": "First Pass: Global Prompt",
+      "bounding": [
+        562.4475861087789,
+        -794.9057253783142,
+        366.7815064995855,
+        543.6091918799057
+      ],
+      "flags": {}
+    },
+    {
+      "id": 10,
+      "title": "Character LoRA Group #1",
+      "bounding": [
+        582.9626960572066,
+        -197.43647569711942,
+        1125.116810959836,
+        566.4895623307282
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 11,
+      "title": "Character LoRA Group #2",
+      "bounding": [
+        584.7577518546323,
+        400.1786122902448,
+        1118.645920509695,
+        566.0767703900952
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 13,
+      "title": "Diffusion Model & Global LoRAs",
+      "bounding": [
+        -1216.0997998707555,
+        -658.1051120654901,
+        478.0464651750258,
+        574.1822440676057
+      ],
+      "flags": {}
+    },
+    {
+      "id": 16,
+      "title": "Character LoRA Group #3",
+      "bounding": [
+        587.1022728694402,
+        1137.9147128556522,
+        1118.645920509695,
+        566.0767703900952
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 17,
+      "title": "Character LoRA Group #4",
+      "bounding": [
+        587.839254068133,
+        1748.63681855497,
+        1118.645920509695,
+        566.0767703900952
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 18,
+      "title": "Character LoRA Group #5",
+      "bounding": [
+        591.3494265213778,
+        2360.089758288885,
+        1118.645920509695,
+        566.0767703900952
+      ],
+      "color": "#8AA",
+      "flags": {}
+    },
+    {
+      "id": 19,
+      "title": "SAM",
+      "bounding": [
+        -734.2116308419693,
+        18.16088125347737,
+        634.890219983195,
+        281.09598455710454
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "frontendVersion": "1.59.6",
+    "comfyui_mcp": {
+      "workflow_uuid": "b825c201-00c8-4a0b-8210-0fe17d2dc990",
+      "workflow_path": "workflows/MOSS bboxes 2character loras sam3.json"
+    },
+    "ue_links": [],
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "links_added_by_ue": [],
+    "ds": {
+      "scale": 0.6301108573562048,
+      "offset": [
+        1420.2845540339763,
+        1055.6895241596073
+      ]
+    }
+  },
+  "version": 0.4
+}
