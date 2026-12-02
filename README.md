@@ -91,12 +91,11 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 
 ## Installation
 
-1. Quit ComfyUI, if it's running.
-2. Download the [latest release](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/releases) and unzip it into your ComfyUI `custom_nodes` directory.
-3. Relaunch ComfyUI.
-4. Download and open this repository's latest `Layout-Studio-MOSS-Regional-LoRAs` JSON workflow in ComfyUI: [click here for the workflow](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/tree/main/workflow)
-5. If any nodes are missing, in the new Node Manager (via Extensions) > In Workflow > Missing Nodes, install *The Layout Studio for MOSS-Image* and/or *ComfyUI-KJNodes* (includes `GrowMaskWithBlur`), then click **Apply Changes**.
-6. ⚠️ **IMPORTANT: Hard-refresh the workflow page**. This is required to make the `Open Layout Studio` button on *The Layout Studio for MOSS-Image* node display. You only need do to this once per fresh install or after an update of the node.
+### Recommended: Install via Workflow JSON (ComfyUI-Manager)
+
+1. Download and open this repository's latest Layout-Studio-MOSS-Regional-LoRAs workflow JSON in ComfyUI. [Click here for the workflow](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/tree/main/workflow).
+2. Install the Missing Node Packs (including _The Layout Studio for MOSS-Image_ and _The Layout Studio MOSS Regional LoRAs Adapter_), then click **Apply Changes** and restart ComfyUI when prompted.
+3. ⚠️ **IMPORTANT: Hard-refresh the workflow page**. This is required to make the `Open Layout Studio` button on *The Layout Studio for MOSS-Image* node display. You only need do to this once per fresh install or after an update of the node.
 
     To hard-refresh a web page on most desktop browsers:
 
@@ -121,7 +120,7 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 Character Items _not_ needing LoRAs must be lower in order than those needing LoRAs. Bypass any unused Character LoRA Groups in the workflow.
 
 6. Adjust bounding box sizes and placement directly on the workspace canvas.
-7. Click Export > **Apply to ComfyUI**.
+7. Click Export > **Apply to workflow**.
 8. In each active Character LoRA Group, load the corresponding LoRA:
 
 <p align="center">
@@ -149,9 +148,8 @@ Character Items _not_ needing LoRAs must be lower in order than those needing Lo
 
 ## Related Projects
 
-- **Standalone Web App:** `layout-studio-moss-image` — [The Layout Studio for MOSS-Image](https://github.com/Rexoplanets/layout-studio-moss-image)
+- **Standalone Web App:** `layout-studio-moss-image` — [The Layout Studio for MOSS-Image](https://github.com/Rexoplanets/layout-studio-moss-image). Runs in any web browser, on any OS. Copy the JSON prompt and drop it in your favorite generator running MOSS-Image.
 - **ComfyUI Layout Node:** `layout-studio-moss-image-comfy-node` — [The Layout Studio for MOSS-Image ComfyUI node](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node) (`LayoutStudioMOSSImageNode`)
-- **THIS REPOSITORY** (`layout-studio-moss-image-regional-loras`) — MOSS Layout to Character Prompts & BBoxes Node (`MOSSLayoutCharacterMasksNode`) *+ SAM 3 regional character LoRA workflow*
 
 ---
 
@@ -191,6 +189,12 @@ If you find this tool useful, feel free to toss me some Buzz on Civitai: [Civita
 ---
 
 ## Changelog
+
+### Version 1.2.1
+
+*2 December 2026*
+
+- Fixed ComfyUI Registry information. No code change from v1.2.0. 
 
 ### Version 1.2.0
 

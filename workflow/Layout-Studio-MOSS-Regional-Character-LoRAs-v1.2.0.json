@@ -144,11 +144,11 @@
         }
       },
       "widgets_values": [
-        "salome-v2-moss-image-epoch-10.safetensors",
+        "nonono_moss-image_1mp_single30.safetensors",
         1
       ],
       "widgets_values_named": {
-        "lora_name": "salome-v2-moss-image-epoch-10.safetensors",
+        "lora_name": "nonono_moss-image_1mp_single30.safetensors",
         "strength_model": 1
       },
       "color": "#232",
@@ -321,7 +321,7 @@
         }
       },
       "widgets_values": [
-        332567700281113,
+        1023345623557166,
         "randomize",
         8,
         1,
@@ -330,7 +330,7 @@
         0.7
       ],
       "widgets_values_named": {
-        "seed": 332567700281113,
+        "seed": 1023345623557166,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -589,7 +589,7 @@
         }
       },
       "widgets_values": [
-        55746214514640,
+        810079895443831,
         "randomize",
         8,
         1,
@@ -598,7 +598,7 @@
         1
       ],
       "widgets_values_named": {
-        "seed": 55746214514640,
+        "seed": 810079895443831,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -883,14 +883,14 @@
       },
       "widgets_values": [
         "{\n  \"summary\": {\n    \"caption\": \"A professional cinematic poster on a dark obsidian background with bold metallic gold serif typography at the top, featuring two distinct anime-style characters side by side in front of a glowing cyan futuristic monolith and moody atmospheric haze: on the left, a blue-haired moth-hybrid girl with iridescent blue-purple wings and dark blue outfit, and on the right, a black-bobbed girl in a light green dress with red trim singing into a vintage microphone under a warm spotlight.\",\n    \"meta\": [\n      \"poster\"\n    ],\n    \"canvas\": \"single\"\n  },\n  \"items\": [\n    {\n      \"label\": \"character\",\n      \"caption\": \"86_(nononononoway), The scene is rendered in the nononononoway style characterized by its hyper-detailed glossy textures dramatic lighting and surreal elements. Painterly anime illustration with semi-realistic cel shading with soft painterly light and shadow, dramatic overcast atmospheric lighting, intricate detailed linework cinematic wide composition with strong scale contrast moody desaturated tones, high-detail digital illustration. mothgirlnono, a human moth hybrid girl named Mothgirlnono. Mothgirlnono has large translucent butterfly wings colored with iridescent blues and purples and silvers. She has long teal-blue hair and blue eyes. She wears a dark blue t-shirt and blue cargo shorts. Mothgirlnono has two large furry blue moth antennae extending from the top of her head. Steeel handcuffs dangle from each of Mothgirlnono's wrists and ankles. She wears baggy dark blue cargo pants with a red research lab armband on one arm. Her light blue wings are partially spread for balance, the translucent membranes revealing a network of darker blue veins radiating from the wing base. Her pale carapace skin shows visible cracks along her knuckles and wrists. Her prism-like eyes, filled with swirling colors of amber, turquoise, and violet, focus intently on the viewer. She wears a dark blue seifuku jacket with white piping along the collar and cuffs, combined with baggy blue cargo pants featuring dangling straps with metal buckles. The red armband on her left arm displays black text reading \\\"LAB-7\\\" in blocky capital letters.\",\n      \"bbox\": [\n        -464,\n        -480,\n        476,\n        -160\n      ]\n    },\n    {\n      \"label\": \"character\",\n      \"caption\": \"An anime-style illustration of kiisa, a girl, shown from the thighs up from the front, singing into a vintage silver microphone, her eyes half closed. She has a soulful expression, fine, tapered eyebrows arch slightly above her half-closed eyes, and her short, straight black hair falls just past the chin in a blunt bob, with a few wisps softly framing her temples and jawline. A vibrant red camellia, with a single green leaf, is tucked behind her right ear. A single warm spotlight from above lights her, with smoke drifting through the beam. She wears a loose, light green off-shoulder dress that shows one shoulder. It has wide short sleeves, a gathered waist just under the chest and a short flared skirt. The neckline, sleeve edges, and hem are finished with red piping that matches the red flower in her hair.\",\n      \"bbox\": [\n        -464,\n        160,\n        480,\n        480\n      ]\n    },\n    {\n      \"label\": \"text\",\n      \"text\": \"MOSS-IMAGE\",\n      \"caption\": \"bold metallic gold serif typography\",\n      \"bbox\": [\n        -496,\n        -464,\n        -336,\n        464\n      ]\n    },\n    {\n      \"label\": \"object\",\n      \"caption\": \"In the background, a futuristic obsidian monolith glowing with neon cyan energy\",\n      \"bbox\": [\n        -150,\n        -300,\n        450,\n        300\n      ]\n    }\n  ],\n  \"bbox_coord_space\": \"abs_centralized\",\n  \"bbox_format\": \"yxyx\"\n}",
-        1024,
-        1024,
+        864,
+        1152,
         null
       ],
       "widgets_values_named": {
         "JSON prompt": "{\n  \"summary\": {\n    \"caption\": \"A professional cinematic poster on a dark obsidian background with bold metallic gold serif typography at the top, featuring two distinct anime-style characters side by side in front of a glowing cyan futuristic monolith and moody atmospheric haze: on the left, a blue-haired moth-hybrid girl with iridescent blue-purple wings and dark blue outfit, and on the right, a black-bobbed girl in a light green dress with red trim singing into a vintage microphone under a warm spotlight.\",\n    \"meta\": [\n      \"poster\"\n    ],\n    \"canvas\": \"single\"\n  },\n  \"items\": [\n    {\n      \"label\": \"character\",\n      \"caption\": \"86_(nononononoway), The scene is rendered in the nononononoway style characterized by its hyper-detailed glossy textures dramatic lighting and surreal elements. Painterly anime illustration with semi-realistic cel shading with soft painterly light and shadow, dramatic overcast atmospheric lighting, intricate detailed linework cinematic wide composition with strong scale contrast moody desaturated tones, high-detail digital illustration. mothgirlnono, a human moth hybrid girl named Mothgirlnono. Mothgirlnono has large translucent butterfly wings colored with iridescent blues and purples and silvers. She has long teal-blue hair and blue eyes. She wears a dark blue t-shirt and blue cargo shorts. Mothgirlnono has two large furry blue moth antennae extending from the top of her head. Steeel handcuffs dangle from each of Mothgirlnono's wrists and ankles. She wears baggy dark blue cargo pants with a red research lab armband on one arm. Her light blue wings are partially spread for balance, the translucent membranes revealing a network of darker blue veins radiating from the wing base. Her pale carapace skin shows visible cracks along her knuckles and wrists. Her prism-like eyes, filled with swirling colors of amber, turquoise, and violet, focus intently on the viewer. She wears a dark blue seifuku jacket with white piping along the collar and cuffs, combined with baggy blue cargo pants featuring dangling straps with metal buckles. The red armband on her left arm displays black text reading \\\"LAB-7\\\" in blocky capital letters.\",\n      \"bbox\": [\n        -464,\n        -480,\n        476,\n        -160\n      ]\n    },\n    {\n      \"label\": \"character\",\n      \"caption\": \"An anime-style illustration of kiisa, a girl, shown from the thighs up from the front, singing into a vintage silver microphone, her eyes half closed. She has a soulful expression, fine, tapered eyebrows arch slightly above her half-closed eyes, and her short, straight black hair falls just past the chin in a blunt bob, with a few wisps softly framing her temples and jawline. A vibrant red camellia, with a single green leaf, is tucked behind her right ear. A single warm spotlight from above lights her, with smoke drifting through the beam. She wears a loose, light green off-shoulder dress that shows one shoulder. It has wide short sleeves, a gathered waist just under the chest and a short flared skirt. The neckline, sleeve edges, and hem are finished with red piping that matches the red flower in her hair.\",\n      \"bbox\": [\n        -464,\n        160,\n        480,\n        480\n      ]\n    },\n    {\n      \"label\": \"text\",\n      \"text\": \"MOSS-IMAGE\",\n      \"caption\": \"bold metallic gold serif typography\",\n      \"bbox\": [\n        -496,\n        -464,\n        -336,\n        464\n      ]\n    },\n    {\n      \"label\": \"object\",\n      \"caption\": \"In the background, a futuristic obsidian monolith glowing with neon cyan energy\",\n      \"bbox\": [\n        -150,\n        -300,\n        450,\n        300\n      ]\n    }\n  ],\n  \"bbox_coord_space\": \"abs_centralized\",\n  \"bbox_format\": \"yxyx\"\n}",
-        "width": 1024,
-        "height": 1024,
+        "width": 864,
+        "height": 1152,
         "Open Layout Studio": null
       },
       "color": "#233",
@@ -1076,7 +1076,8 @@
       ],
       "properties": {
         "Node name for S&R": "MOSSLayoutCharacterMasksNode",
-        "aux_id": null,
+        "cnr_id": "layout-studio-moss-image-regional-loras-adapter",
+        "aux_id": "rexoplanets/layout-studio-moss-image-regional-loras-adapter",
         "ver": "unknown"
       },
       "widgets_values": [
@@ -1200,7 +1201,7 @@
         }
       },
       "widgets_values": [
-        305035344502083,
+        779785940645989,
         "randomize",
         8,
         1,
@@ -1209,7 +1210,7 @@
         0.7
       ],
       "widgets_values_named": {
-        "seed": 305035344502083,
+        "seed": 779785940645989,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -1372,11 +1373,11 @@
         }
       },
       "widgets_values": [
-        "Beka Moss.safetensors",
+        "moss_kisa_v1.0.safetensors",
         1
       ],
       "widgets_values_named": {
-        "lora_name": "Beka Moss.safetensors",
+        "lora_name": "moss_kisa_v1.0.safetensors",
         "strength_model": 1
       },
       "color": "#232",
@@ -2545,7 +2546,7 @@
         }
       },
       "widgets_values": [
-        9730264985230,
+        454632744345405,
         "randomize",
         8,
         1,
@@ -2554,7 +2555,7 @@
         0.7
       ],
       "widgets_values_named": {
-        "seed": 9730264985230,
+        "seed": 454632744345405,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -2688,7 +2689,7 @@
         }
       },
       "widgets_values": [
-        360324489645285,
+        785372941343045,
         "randomize",
         8,
         1,
@@ -2697,7 +2698,7 @@
         0.7
       ],
       "widgets_values_named": {
-        "seed": 360324489645285,
+        "seed": 785372941343045,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -3075,7 +3076,7 @@
         }
       },
       "widgets_values": [
-        773083417804090,
+        427618185768630,
         "randomize",
         8,
         1,
@@ -3084,7 +3085,7 @@
         0.7
       ],
       "widgets_values_named": {
-        "seed": 773083417804090,
+        "seed": 427618185768630,
         "control_after_generate": "randomize",
         "steps": 8,
         "cfg": 1,
@@ -4296,10 +4297,10 @@
     "VHS_KeepIntermediate": true,
     "links_added_by_ue": [],
     "ds": {
-      "scale": 0.6301108573562048,
+      "scale": 0.6986841395223059,
       "offset": [
-        1420.2845540339763,
-        1055.6895241596073
+        -146.29438866403794,
+        15.961073080039588
       ]
     }
   },
