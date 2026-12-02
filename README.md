@@ -92,9 +92,9 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 ## Installation
 
 1. Quit ComfyUI, if it's running.
-2. Download the [latest release](https://github.com/Rexoplanets/layout-studio-moss-image-to-regional-loras-adapter/releases) and unzip it into your ComfyUI `custom_nodes` directory.
+2. Download the [latest release](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/releases) and unzip it into your ComfyUI `custom_nodes` directory.
 3. Relaunch ComfyUI.
-4. Download and open this repository's latest `Layout-Studio-MOSS-Regional-LoRAs` JSON workflow in ComfyUI: [click here for the workflow](https://github.com/Rexoplanets/layout-studio-moss-image-to-regional-loras-adapter/tree/main/workflow)
+4. Download and open this repository's latest `Layout-Studio-MOSS-Regional-LoRAs` JSON workflow in ComfyUI: [click here for the workflow](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/tree/main/workflow)
 5. If any nodes are missing, in the new Node Manager (via Extensions) > In Workflow > Missing Nodes, install *The Layout Studio for MOSS-Image* and/or *ComfyUI-KJNodes* (includes `GrowMaskWithBlur`), then click **Apply Changes**.
 6. ⚠️ **IMPORTANT: Hard-refresh the workflow page**. This is required to make the `Open Layout Studio` button on *The Layout Studio for MOSS-Image* node display. You only need do to this once per fresh install or after an update of the node.
 
@@ -168,7 +168,7 @@ nodes.py                              Regional LoRA Adapter node
 
 ## Feedback & support
 
-Encountered a bug or have a feature request? [Report an issue here on GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-to-regional-loras-adapter/issues). If you don't have a GitHub account, leave a comment on the Civitai page : [Civitai.red](#) / [Civitai.com](#).
+Encountered a bug or have a feature request? [Report an issue here on GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter/issues). If you don't have a GitHub account, leave a comment on the Civitai page : [Civitai.red](#) / [Civitai.com](#).
 
 ---
 
