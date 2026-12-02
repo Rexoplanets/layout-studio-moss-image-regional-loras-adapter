@@ -109,6 +109,9 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 1. In The Layout Studio for MOSS-Image node, click **Open Layout Studio**.
 2. Click **Reset** to start with a clean canvas.
 3. In the _Summary & Settings_ tab (tab 1), configure your Global Scene Summary, canvas aspect ratio dimensions, megapixels, meta tags, and color palette and/or type of lighting.
+
+    💡 TIP: In the summary, be sure to mention each character and what they're doing. No need to describe them in detail, but this will help the first pass of the workflow better define which character goes where and can help avoid concept bleed.
+
 4. Click **+ Add Bounding Box** in the header to add `Text`, `Object`, or `Character Item` bounding boxes to the canvas and their corresponding "cards" in the *Items* tab (tab 2).
 5. Enter the text (for Text Items) and the `caption` (prompt) in each Item Card.
 
@@ -194,7 +197,7 @@ If you find this tool useful, feel free to toss me some Buzz on Civitai: [Civita
 
 *2 December 2026*
 
-- Fixed ComfyUI Registry information. No code change from v1.2.0. 
+- Fixed ComfyUI Registry information. No code change from v1.2.0.
 
 ### Version 1.2.0
 
