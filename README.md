@@ -41,7 +41,10 @@ Of course, it isn't 100% foolproof 😬 as with all regional-prompting solutions
 However, instead of inpainting full rectangular bounding boxes, which can pull in unwanted details behind and around the character, this workflow uses **SAM 3 box-guided segmentation with mask expansion and feathering** to keep characters as separate as possible.
 
 <p align="center">
-  <img src="./images/screenshots/layout-studio-moss-image-regional-loras-anime.webp" width="800" alt="The Layout Studio for MOSS-Image: Regional LoRAs Adapter + Workflow">
+  <img src="./images/screenshots/layout-studio-moss-image-regional-loras-mix.webp" width="600" alt="The Layout Studio for MOSS-Image: Regional LoRAs Adapter + Workflow">
+</p>
+<p align="center">
+<em>Default workflow output image. Not cherry-picked or refined in any way.</em>
 </p>
 
 ---
@@ -79,7 +82,7 @@ A big shoutout to Reddit user [u/collectedtooth404](https://www.reddit.com/user/
 - **SAM 3 weights** in `ComfyUI/models/checkpoints/` - The official SAM 3 weights (from Meta's `sam3` repository) or a compatible community-quantized SAM 3 checkpoint supported by your SAM 3 loader node. By default, the attached workflow uses (`sam3.1_multiplex_int8_convrot_selective_fp16clip_fp32source.safetensors`) (_link in workflow_)
 - **Character & Global LoRAs:** Placed in `ComfyUI/models/loras/`.
 
-- Checkpoints used for the purposes of this README:
+- Checkpoints used for demo images:
 
   - [Salomé](https://civitai.com/models/2986029/oc-salome-character-lora-for-krea-2-and-moss-image?modelVersionId=3421270)
   - [Beka](https://civitai.red/models/3003091/beka-character)
